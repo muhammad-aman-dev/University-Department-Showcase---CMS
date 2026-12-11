@@ -37,6 +37,7 @@ const links = [
     ],
   },
   { label: "Projects", href: "/projects" },
+  { label: "Achievements", href: "/achievements" },
   { label: "News", href: "/news" },
   { label: "Events", href: "/events" },
   { label: "Contact", href: "/contact" },

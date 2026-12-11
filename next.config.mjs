@@ -3,7 +3,7 @@ const nextConfig = {
   reactCompiler: true,
 
   images: {
-    qualities: [70, 75, 100],
+    qualities: [70, 75, 90, 100],
     remotePatterns: [
       {
         protocol: 'https',
