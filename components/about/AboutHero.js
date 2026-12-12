@@ -49,9 +49,11 @@ export default function AboutHero({ title }) {
             Discover our academic journey, vision, mission, and commitment to
             excellence in computer science education, research, and innovation.
           </p>
-
           {/* Decorative Accent */}
-          <div className="mt-6 h-1 w-16 rounded-full bg-amber-400" />
+          <div className="mt-6 flex items-center gap-3">
+          <div className="h-1 w-16 rounded-full bg-amber-400" />
+          <span className="h-px w-16 rounded-full bg-white/20" />
+        </div>
         </div>
       </div>
     </section>

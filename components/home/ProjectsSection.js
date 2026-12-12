@@ -7,14 +7,21 @@ export default function ProjectsSection({ projects }) {
 
   return (
     <section className="mx-auto max-w-7xl px-6 py-24 sm:px-8 lg:px-12">
-      <div className="flex items-end justify-between mb-12">
-        <div>
-          <h2 className="mt-1 text-3xl font-bold tracking-tight text-slate-900">Featured Student Projects</h2>
+      <div className="mb-12 flex items-end justify-between gap-4">
+          <div>
+            <h2 className="mt-1 text-3xl font-bold tracking-tight text-slate-900">
+              Featured Student Projects
+            </h2>
+            <div className="mt-3 h-1 w-12 rounded-full bg-amber-400" />
+          </div>
+
+          <Link
+            href="/projects"
+            className="shrink-0 text-sm font-semibold text-blue-600 transition hover:text-blue-800"
+          >
+            View all &rarr;
+          </Link>
         </div>
-        <Link href="/projects" className="text-sm font-semibold text-blue-600 hover:text-blue-800 transition">
-          View All &rarr;
-        </Link>
-      </div>
 
       <div className="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-3">
         {projects.slice(0, 3).map((proj, idx) => (
